@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e9">
+  <title>Our Little Universe ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain"></div>
+
+  <main id="introScreen" class="intro-screen">
+    <div class="intro-sparkle sparkle-one">✦</div>
+    <div class="intro-sparkle sparkle-two">♡</div>
+    <div class="envelope-wrap">
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <button class="envelope" id="openEnvelope" aria-label="Open your letter">
+        <span class="envelope-letter">for you, always ♡</span>
+        <span class="envelope-flap"></span>
+        <span class="envelope-heart">♡</span>
+      </button>
+      <h1 class="intro-title">Hey, Kanu.</h1>
+      <p class="intro-copy">I made a little place for us.<br>Come take a look?</p>
+      <button class="primary-button" id="enterSite">Open your surprise <span>♡</span></button>
+      <p class="tiny-note">made with a ridiculous amount of love</p>
+    </div>
+  </main>
+
+  <div id="siteShell" class="site-shell hidden">
+    <header class="topbar">
+      <button class="brand" data-go="home" aria-label="Go home">our little <span>universe</span> ♡</button>
+      <div class="topbar-right">
+        <span class="topbar-note">a little corner, just for us</span>
+        <button class="music-toggle" id="musicToggle" aria-expanded="false">♫ <span>Our music</span></button>
+      </div>
+    </header>
+
+    <section id="musicPanel" class="music-panel hidden">
+      <div class="music-panel-head">
+        <div>
+          <p class="eyebrow">A LITTLE SOUNDTRACK</p>
+          <h3>Pick our song ♡</h3>
+        </div>
+        <button class="icon-button" id="closeMusic" aria-label="Close music player">×</button>
+      </div>
+      <label class="song-label" for="songSelect">Choose a song</label>
+      <select id="songSelect">
+        <option value="">Choose a song…</option>
+        <option value="music/song1.m4a">Blue by Yung Kai</option>
+        <option value="music/song2.m4a">There Is A Light That Never Goes Out by The Smiths</option>
+        <option value="music/song3.mp3">Steal My Girl by One Direction</option>
+        <option value="music/song4.m4a">Rakhlo Tum Chhupake by Arpit Bala</option>
+        <option value="music/song6.m4a">Deewane by Navaan Sandhu</option>
+      </select>
+      <div class="player-controls">
+        <button class="round-control" id="playPause" aria-label="Play or pause">▶</button>
+        <div class="track-info">
+          <span id="trackName">Nothing playing yet</span>
+          <span class="track-hint">Pick another whenever you feel like it</span>
+        </div>
+        <span class="music-note">♫</span>
+      </div>
+      <audio id="audioPlayer" preload="none"></audio>
+      
+    </section>
+
+    <nav id="mainNav" class="main-nav hidden" aria-label="Main navigation">
+      <button class="nav-link active" data-go="home">Home</button>
+      <button class="nav-link" data-go="story">Our Story</button>
+      <button class="nav-link" data-go="posts">Cute Posts</button>
+      <button class="nav-link" data-go="gallery">Her Gallery</button>
+      <button class="nav-link" data-go="arcade">Our Arcade</button>
+      <button class="nav-link" data-go="meeting">The Day We Met</button>
+      <button class="nav-link" data-go="letter">A Letter</button>
+    </nav>
+
+    <div class="page-wrap">
+      <section class="page active" id="home">
+        <div class="home-hero">
+          <div class="hero-copy">
+            <p class="eyebrow">A PLACE MADE WITH LOVE</p>
+            <h1>Welcome to<br><em>our little universe.</em></h1>
+            <p class="hero-description">A few things I wanted to put together for you. Our memories, your pictures, and the little things that remind me of us.</p>
+            <button class="primary-button" data-go="story">Let's wander around <span>♡</span></button>
+            <p class="handwritten hero-handwritten">you + me, in our own little world</p>
+          </div>
+          <div class="hero-art">
+            <div class="sunburst">✳</div>
+            <div class="hero-polaroid">
+              <div class="photo-placeholder"><span>our favourite<br>memory goes here</span><b>♡</b></div>
+              <p>my favourite person<br><strong>you, obviously. I'll update it after today hehe</strong></p>
+            </div>
+            <span class="sticker sticker-heart">♡</span>
+            <span class="sticker sticker-star">✦</span>
+            <span class="sticker sticker-flower">✿</span>
+            <span class="hero-tape"></span>
+          </div>
+        </div>
+
+        <div class="section-heading home-heading">
+          <p class="eyebrow">OPEN A LITTLE CHAPTER</p>
+          <h2>Where would you like to go?</h2>
+          <p>Every card has a little piece of us in it.</p>
+        </div>
+        <div class="chapter-grid">
+          <button class="chapter-card card-rose" data-go="story"><span class="chapter-number">01</span><span class="chapter-icon">♡</span><strong>Our Story</strong><small>How our little story began</small><span class="card-arrow">↗</span></button>
+          <button class="chapter-card card-cream" data-go="posts"><span class="chapter-number">02</span><span class="chapter-icon">✿</span><strong>Our Cute Little Corner</strong><small>Posts that are so us</small><span class="card-arrow">↗</span></button>
+          <button class="chapter-card card-pink" data-go="gallery"><span class="chapter-number">03</span><span class="chapter-icon">📷</span><strong>Her Gallery</strong><small>A gallery of my favourite view</small><span class="card-arrow">↗</span></button>
+          <button class="chapter-card card-peach" data-go="arcade"><span class="chapter-number">04</span><span class="chapter-icon">☆</span><strong>Our Little Arcade</strong><small>A little playtime</small><span class="card-arrow">↗</span></button>
+          <button class="chapter-card card-blue" data-go="meeting"><span class="chapter-number">05</span><span class="chapter-icon">☼</span><strong>The Day We Met</strong><small>From pixels to real life</small><span class="card-arrow">↗</span></button>
+          <button class="chapter-card card-letter" data-go="letter"><span class="chapter-number">06</span><span class="chapter-icon">✉</span><strong>A Letter For You</strong><small>Something from my heart</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="home-footer handwritten">made for you, with all my heart ♡</div>
+      </section>
+
+      <section class="page inner-page" id="story">
+        <button class="back-link" data-go="home">← Back to our universe</button>
+        <div class="section-heading">
+          <p class="eyebrow">CHAPTER 01</p><h1>Our <em>Story.</em></h1>
+          <p>Little moments that somehow became my favourite story.</p>
+        </div>
+        <div class="story-intro-note">
+          <span class="story-stamp"></span>
+          <p>It started with a conversation, turned into a little feeling, and before we knew it, became <em>us.</em></p>
+          <span class="handwritten">♡</span>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-entry left">
+            <span class="timeline-dot">♡</span>
+            <div class="timeline-card">
+              <p class="timeline-date">26 NOVEMBER</p>
+              <span class="timeline-mini"></span>
+              <h2>When we started talking.</h2>
+              <p>Remember how we met on Snapchat as strangers, and ended up being this much in love? :) 26th November 2026 was the first page of our story.</p>
+              <span class="handwritten">and look at us now…</span>
+            </div>
+          </article>
+
+          <article class="timeline-entry right">
+            <span class="timeline-dot">✿</span>
+            <div class="timeline-card">
+              <p class="timeline-date">2 DECEMBER</p>
+              <span class="timeline-mini"></span>
+              <h2>I was starting to like you.</h2>
+              <p>Somewhere around this day, I realised I was starting to like you. You were cute, so talkative, and had this innocence about you that I found so endearing. Without even noticing, you were becoming my favourite person to talk to.</p>
+              <span class="handwritten"></span>
+            </div>
+          </article>
+
+          <article class="timeline-entry left">
+            <span class="timeline-dot">♡</span>
+            <div class="timeline-card featured-timeline-card">
+              <p class="timeline-date">10 DECEMBER</p>
+              <span class="timeline-mini"></span>
+              <h2>The confession. The yes. <em>Us.</em></h2>
+              <p>10 December was the day we became us. I think that date will always have a special place in my heart.</p>
+              <span class="handwritten">my favourite decision ♡</span>
+              <span class="timeline-ribbon">OUR COMMITMENT DAY</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="one-am-card">
+          <div class="clock-doodle">01<span>:</span>00 <small>AM</small></div>
+          <div class="one-am-copy">
+            <p class="eyebrow">A RITUAL OF OUR OWN</p>
+            <h2>And then there were our 1 AM talks.</h2>
+            <p>Talking at 1 AM became our little daily ritual. Just us, our conversations, and the world feeling a little quieter. And of course, there were those times you fell asleep right there in the middle of our chat. I still find that ridiculously cute.</p>
+            <span class="handwritten"></span>
+          </div>
+        </div>
+
+        <p class="story-ending handwritten">26 November to 10 December… and a thousand little moments after. From Snapchat strangers to this. I'm so glad it was you, Kanishka. ♡</p>
+      </section>
+
+      <section class="page inner-page" id="posts">
+        <button class="back-link" data-go="home">← Back to our universe</button>
+        <div class="section-heading">
+          <p class="eyebrow">CHAPTER 02</p><h1>Our cute little <em>corner.</em></h1>
+          <p>A few things that made me think of us.</p>
+        </div>
+        <div class="content-grid media-wall" id="postsGrid">
+          <article class="media-card post-card"><div class="media-frame"><img src="images/posts/post1.jpeg" alt="Cute post one"><span class="image-fallback">POST 01<br>add your screenshot ♡</span></div><span class="tape-mark"></span></article>
+          <article class="media-card post-card"><div class="media-frame"><img src="images/posts/post2.jpeg" alt="Cute post two"><span class="image-fallback">POST 02<br>add your saved image ♡</span></div><span class="tape-mark"></span></article>
+          <article class="media-card post-card"><div class="media-frame"><img src="images/posts/post3.jpg" alt="Cute post three"><span class="image-fallback">POST 03<br>add your inside joke ♡</span></div><span class="tape-mark"></span></article>
+          <article class="media-card post-card"><div class="media-frame"><img src="images/posts/post4.jpg" alt="Cute post four"><span class="image-fallback">POST 04<br>add your screenshot ♡</span></div><span class="tape-mark"></span></article>
+          <article class="media-card post-card"><div class="media-frame"><img src="images/posts/post5.jpg" alt="Cute post five"><span class="image-fallback">POST 05<br>add your saved image ♡</span></div><span class="tape-mark"></span></article>
+          <article class="media-card post-card"><div class="media-frame"><img src="images/posts/post6.jpg" alt="Cute post six"><span class="image-fallback">POST 06<br>add your inside joke ♡</span></div><span class="tape-mark"></span></article>
+        </div>
+      </section>
+
+      <section class="page inner-page" id="gallery">
+        <button class="back-link" data-go="home">← Back to our universe</button>
+        <div class="section-heading">
+          <p class="eyebrow">CHAPTER 03</p><h1>My favourite <em>view.</em></h1>
+          <p>Just you. Obviously.</p>
+        </div>
+        <div class="gallery-intro handwritten">a whole gallery, and still not enough ♡</div>
+        <div class="content-grid gallery-grid media-wall" id="galleryGrid">
+          <article class="media-card polaroid"><div class="media-frame"><img src="images/her/her1.jpg" alt="Kanishka photo one"><span class="image-fallback">HER PHOTO 01 ♡</span></div><p class="caption-space" contenteditable="true" data-placeholder="effortlessly beautiful hehe"></p></article>
+          <article class="media-card polaroid"><div class="media-frame"><img src="images/her/her2.jpg" alt="Kanishka photo two"><span class="image-fallback">HER PHOTO 02 ♡</span></div><p class="caption-space" contenteditable="true" data-placeholder="baby kanuu yayyyy"></p></article>
+          <article class="media-card polaroid"><div class="media-frame"><img src="images/her/her3.jpg" alt="Kanishka photo three"><span class="image-fallback">HER PHOTO 03 ♡</span></div><p class="caption-space" contenteditable="true" data-placeholder="rakhlo tum chhupake ko justify krte hue"></p></article>
+          <article class="media-card polaroid"><div class="media-frame"><img src="images/her/her4.jpg" alt="Kanishka photo four"><span class="image-fallback">HER PHOTO 04 ♡</span></div><p class="caption-space" contenteditable="true" data-placeholder="hawttttt"></p></article>
+          <article class="media-card polaroid"><div class="media-frame"><img src="images/her/her5.jpg" alt="Kanishka photo five"><span class="image-fallback">HER PHOTO 05 ♡</span></div><p class="caption-space" contenteditable="true" data-placeholder="I want our daughter to be like her"></p></article>
+          <article class="media-card polaroid"><div class="media-frame"><img src="images/her/her6.jpg" alt="Kanishka photo six"><span class="image-fallback">HER PHOTO 06 ♡</span></div><p class="caption-space" contenteditable="true" data-placeholder="aesthetic ki 14 hehe"></p></article>
+        </div>
+      </section>
+
+      <section class="page inner-page" id="arcade">
+        <button class="back-link" data-go="home">← Back to our universe</button>
+        <div class="section-heading">
+          <p class="eyebrow">CHAPTER 05</p><h1>Our little <em>arcade.</em></h1>
+          <p>Because we should have some fun in here too.</p>
+        </div>
+        <div class="arcade-layout">
+          <article class="arcade-game"><span class="game-sticker">♡</span><p class="eyebrow">A LITTLE BOOST</p><h2>Compliment machine</h2><p>Press the button whenever you need a reminder of how loved you are.</p><button class="primary-button" id="complimentButton">Give me a compliment ♡</button><p id="complimentText" class="handwritten game-result" aria-live="polite"></p></article>
+          <article class="arcade-game heart-game"><span class="game-sticker">✦</span><p class="eyebrow">A TINY CHALLENGE</p><h2>Catch the hearts!</h2><p>Catch as many hearts as you can before the timer runs out.</p><div class="game-stats"><span>Hearts: <b id="heartScore">0</b></span><span>Time: <b id="heartTime">15</b>s</span></div><div class="heart-play-area" id="heartPlayArea"><span class="game-instructions">Press start, then tap the hearts ♡</span></div><button class="primary-button" id="startHeartGame">Start playing ♡</button><p id="heartGameMessage" class="handwritten game-result" aria-live="polite"></p></article>
+        </div>
+        <p class="arcade-signoff handwritten">daddy loves you my baby girl mwahhh ♡</p>
+      </section>
+
+      <section class="page inner-page" id="meeting">
+        <button class="back-link" data-go="home">← Back to our universe</button>
+        <div class="section-heading">
+          <p class="eyebrow">CHAPTER 06</p><h1>From pixels to <em>reality.</em></h1>
+          <p>Today, our online story gets a real-life chapter.</p>
+        </div>
+        <div class="meeting-card meeting-today"><span class="meeting-sun">☼</span><p class="handwritten">the beginning of a new chapter</p><h2>Our favourite chapter is here.</h2><p>After all those messages, calls and 1 AM conversations, today we finally get to meet in person. No more imagining what it will feel like. It is happening. ♡</p><div class="zero-countdown"><span>00</span><small>HR</small><i>:</i><span>00</span><small>MIN</small></div><div class="today-stamp">IT'S TODAY! ♡</div><p class="handwritten">from pixels to the person i can't wait to see</p><div class="meeting-photo-placeholder">our first picture together ♡<small>I'll add it today hehe</small></div></div>
+      </section>
+
+      <section class="page inner-page" id="letter">
+        <button class="back-link" data-go="home">← Back to our universe</button>
+        <div class="section-heading">
+          <p class="eyebrow">THE LAST CHAPTER</p><h1>A letter, <em>for you.</em></h1>
+          <p>Some things are better said from the heart.</p>
+        </div>
+        <article class="letter-paper"><p class="handwritten">to my favourite person,</p><h2>Dear Kanishka,</h2><div class="letter-writing-space" contenteditable="true" data-placeholder="Hope you like whatever i could make for you my love, It took me quite some time to make, but still i had to rush in towards the end lol. Anyways, hope we see many more summers and winters together, cuz I swear I love you so much like you don't even know...I LOVE YOU SO SO SO MUCH MY BABY GIRL MWAHHHHH."></div><p class="handwritten signature">yours, always ♡</p></article>
+      </section>
+    </div>
+    <footer class="site-footer"><span>our little universe ♡</span><span>made with love, just for you</span></footer>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
